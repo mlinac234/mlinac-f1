@@ -1,0 +1,14 @@
+# Datoteke koje ne treba slati Dockeru pri izradi slike (manji kontekst, brži build)
+.git
+.gitignore
+.dockerignore
+Dockerfile
+docker-compose.yml
+.env
+.env.*
+*.md
+BILJESKE.md
+README.md
+nginx
+**/node_modules
+src/data/content.json

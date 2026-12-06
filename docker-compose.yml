@@ -1,0 +1,33 @@
+# Lokalno pokretanje: aplikacija + vlastita Postgres baza (za testiranje bez Neona).
+#   docker compose up --build        pokreće sve na http://localhost:8080
+#   docker compose down              gasi (podaci ostaju u volumenu)
+#   docker compose down -v           gasi i briše bazu
+services:
+  db:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_USER: f1
+      POSTGRES_PASSWORD: f1lozinka
+      POSTGRES_DB: f1
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U f1 -d f1"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+
+  app:
+    build: .
+    ports:
+      - "8080:8080"
+    environment:
+      DATABASE_URL: postgres://f1:f1lozinka@db:5432/f1
+      SESSION_SECRET: ${SESSION_SECRET:-lokalni-razvojni-kljuc-promijeni-me}
+      ADMIN_USERNAME: ${ADMIN_USERNAME:-luka}
+    depends_on:
+      db:
+        condition: service_healthy
+
+volumes:
+  pgdata:

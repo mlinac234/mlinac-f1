@@ -1,0 +1,12 @@
+# Tajne i lokalne postavke (nikad u repozitorij)
+.env
+.env.*
+!.env.example
+
+# Ovisnosti i privremene datoteke
+node_modules/
+*.log
+
+# Neiskorišteno / privatno
+src/data/content.json
+BILJESKE.md
