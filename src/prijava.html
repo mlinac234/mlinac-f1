@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="hr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Prijava | Luka Mlinac</title>
+  <meta name="description" content="Prijava i registracija za spremanje vlastitih ocjena utrka.">
+  <link rel="stylesheet" href="css/fonts.css?v=9">
+  <link rel="stylesheet" href="css/style.css?v=18">
+</head>
+<body data-page="prijava">
+  <div class="kerb" aria-hidden="true"></div>
+  <nav class="topnav" aria-label="Glavna navigacija"><span class="tag"><i aria-hidden="true"></i>MLI</span><a href="index.html">Početna</a><a href="utrke.html">Utrke</a><a href="statistika.html">Statistika</a><a href="o-meni.html">O meni</a><a href="ocjenjivanje.html">O ocjenjivanju</a><a href="prijava.html" id="navauth" class="navauth" aria-current="page">Prijava</a></nav>
+
+  <header class="page-head">
+    <h1 id="ph">Prijava</h1>
+    <p id="pp">Račun služi za spremanje tvojih ocjena utrka. S računom su ocjene dostupne na svakom uređaju, a bez njega ostaju samo u ovom pregledniku.</p>
+  </header>
+
+  <main>
+    <section class="auth" id="gost" aria-labelledby="ph" hidden>
+      <div class="seg" role="group" aria-label="Prijava ili registracija" id="atab">
+        <button type="button" id="t-prijava" aria-pressed="true">Prijava</button>
+        <button type="button" id="t-reg" aria-pressed="false">Registracija</button>
+      </div>
+      <form id="aform" novalidate>
+        <label for="au">Korisničko ime</label>
+        <input id="au" name="username" type="text" autocomplete="username" minlength="3" maxlength="24" required>
+        <p class="hintf" id="au-h" hidden>3 do 24 znaka: slova, brojevi, točka, crtica i podcrta.</p>
+        <label for="ap">Lozinka</label>
+        <input id="ap" name="password" type="password" autocomplete="current-password" minlength="8" maxlength="72" required>
+        <p class="hintf" id="ap-h" hidden>Najmanje 8 znakova.</p>
+        <button type="submit" class="more primary" id="asub">Prijavi se</button>
+        <p class="aerr" id="aerr" role="alert"></p>
+      </form>
+    </section>
+
+    <section class="auth" id="clan" aria-labelledby="ph" hidden>
+      <p class="lead">Prijavljen si kao <b id="an"></b>.</p>
+      <p id="aadm" hidden>Ovo je administratorski račun: tvoje ocjene prikazuju se svima kao <b>Lukine ocjene</b>.</p>
+      <p>Ocjene upisuješ na stranici Utrke, u prikazu "Moje ocjene". Spremaju se na račun odmah nakon odabira.</p>
+      <div class="arow">
+        <a class="more primary" href="utrke.html">Idi na utrke</a>
+        <button type="button" class="more" id="aout">Odjavi se</button>
+      </div>
+    </section>
+
+    <p class="aerr" id="anodb" hidden>Prijava trenutno nije dostupna. Ocjene se i dalje spremaju u tvom pregledniku.</p>
+  </main>
+
+  <footer>
+    <span class="tag"><i aria-hidden="true"></i>MLI</span>
+    <nav id="links" aria-label="Poveznice"></nav>
+  </footer>
+
+  <noscript><p class="ns">Za prikaz ocjena uključi JavaScript.</p></noscript>
+  <script src="js/prijava.js?v=18" defer></script>
+  <script src="js/app.js?v=18"></script>
+</body>
+</html>

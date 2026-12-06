@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="hr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>O ocjenjivanju | Luka Mlinac</title>
+  <meta name="description" content="Metodologija ocjenjivanja utrka Formule 1 i izvori podataka.">
+  <link rel="stylesheet" href="css/fonts.css?v=9">
+  <link rel="stylesheet" href="css/style.css?v=18">
+</head>
+<body data-page="ocjenjivanje">
+  <div class="kerb" aria-hidden="true"></div>
+  <nav class="topnav" aria-label="Glavna navigacija"><span class="tag"><i aria-hidden="true"></i>MLI</span><a href="index.html">Početna</a><a href="utrke.html">Utrke</a><a href="statistika.html">Statistika</a><a href="o-meni.html">O meni</a><a href="ocjenjivanje.html" aria-current="page">O ocjenjivanju</a><a href="prijava.html" id="navauth" class="navauth">Prijava</a></nav>
+
+  <header class="page-head">
+    <h1>O ocjenjivanju</h1>
+    <p>Kako ocjenjujem utrke, odakle su podaci i kako su brojke izračunate.</p>
+  </header>
+
+  <main class="tekst">
+    <section aria-labelledby="o1">
+      <h2 id="o1">Tri sektora</h2>
+      <p>Kao na timing ekranu, svaku utrku dijelim na tri dijela i svaki ocjenjujem od 1 do 10. Borbe govore o tome koliko je bilo dvoboja i pretjecanja na stazi, Strategija o taktici, boksovima i odlukama timova, a Završnica o tome kako se utrka rasplela do cilja. Ocjena utrke je prosjek tri sektora, a računa se samo kad su sva tri ocijenjena.</p>
+      <p>Boje su iste kao na timing ekranu: 9 do 10 ljubičasto, 7 do 8 zeleno, 5 do 6 žuto i 1 do 4 crveno.</p>
+    </section>
+
+    <section aria-labelledby="o2">
+      <h2 id="o2">Tri prikaza</h2>
+      <p>Na stranici Utrke možeš birati između ocjena publike, mojih ocjena i svojih ocjena. Publika su prosjeci čitatelja RaceFansa za svaku utrku, a za neke utrke nema podataka. Svoje ocjene upisuješ u izborniku svakog sektora i one ostaju samo u tvom pregledniku, nitko ih drugi ne vidi.</p>
+    </section>
+
+    <section aria-labelledby="o3">
+      <h2 id="o3">Pretjecanja su procjena</h2>
+      <p>Službenog broja pretjecanja nema, pa ga procjenjujem iz vremena krugova. Usporedim poredak vozača na kraju svakog kruga s poretkom prethodnog kruga (prvi krug sa startnom rešetkom) i brojim zamjene mjesta. Ne brojim vozače koji su u tom ili prethodnom krugu bili u boksu, ni zaostale za krug. Rezultat je okvirna brojka, pa je tako i označena. Pravila i automobili su se kroz godine mijenjali, zato brojke između sezona nisu savršeno usporedive.</p>
+    </section>
+
+    <section aria-labelledby="o4">
+      <h2 id="o4">Izvori podataka</h2>
+      <ul class="izvori">
+        <li><b>RaceFans</b>: ocjene čitatelja po utrkama.</li>
+        <li><b>F1DB</b> (CC BY 4.0): popis utrka, rezultati, startne pozicije i timovi.</li>
+        <li><b>RaceData</b> (CC0): vremena krugova i boksovi, na kojima se temelji procjena pretjecanja.</li>
+        <li><b>bacinger/f1-circuits</b> (MIT): obrisi staza.</li>
+        <li><b>Službene stranice formula1.com</b>: poveznice na rezultate svake utrke.</li>
+        <li><b>Fontovi</b> Big Shoulders Display i Hanken Grotesk (SIL OFL).</li>
+      </ul>
+      <p>Boje i kratice timova su moj izbor, a ne službeni logotipi. Fotografije na stranici Vettel preuzete su s weba i koriste se samo u obrazovne svrhe.</p>
+    </section>
+
+    <section aria-labelledby="o5">
+      <h2 id="o5">Kako je stranica napravljena</h2>
+      <p>Stranica je statička: HTML, CSS i JavaScript bez okvira, a podaci su u JSON datotekama. Služi je nginx u Docker slici (<a href="https://hub.docker.com/r/lukamlinac/mlinac-f1-ocjene">lukamlinac/mlinac-f1-ocjene</a>), a pokreće se na platformi Render. Cijeli postupak je opisan u README-u projekta.</p>
+    </section>
+  </main>
+
+  <footer>
+    <span class="tag"><i aria-hidden="true"></i>MLI</span>
+    <nav id="links" aria-label="Poveznice"></nav>
+  </footer>
+
+  <noscript><p class="ns">Za prikaz ocjena uključi JavaScript.</p></noscript>
+  <script src="js/app.js?v=18"></script>
+</body>
+</html>

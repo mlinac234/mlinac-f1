@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="hr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Luka Mlinac | ocjene utrka Formule 1 od 2012.</title>
+  <meta name="description" content="Osobna stranica Luke Mlinca: ocjene svih utrka Formule 1 od 2012., u tri sektora.">
+  <link rel="stylesheet" href="css/fonts.css?v=9">
+  <link rel="stylesheet" href="css/style.css?v=18">
+</head>
+<body data-page="home">
+  <div class="kerb" aria-hidden="true"></div>
+  <nav class="topnav" aria-label="Glavna navigacija"><span class="tag"><i aria-hidden="true"></i>MLI</span><a href="index.html" aria-current="page">Početna</a><a href="utrke.html">Utrke</a><a href="statistika.html">Statistika</a><a href="o-meni.html">O meni</a><a href="ocjenjivanje.html">O ocjenjivanju</a><a href="prijava.html" id="navauth" class="navauth">Prijava</a></nav>
+
+  <header class="hero">
+    <div class="hero-text">
+      <h1>Luka Mlinac</h1>
+      <p>Studiram multimediju u Rijeci. Formulu 1 pratim od 2012. i svaku utrku ocjenjujem u tri sektora, kao na timing ekranu.</p>
+    </div>
+    <div class="circuit-wrap">
+    <svg class="circuit" viewBox="0 0 420 270" role="img" aria-labelledby="ct">
+      <title id="ct">Staza podijeljena u tri sektora s autom koji vozi krug</title>
+      <defs>
+        <path id="track" pathLength="3" d="M60,170 C45,120 80,70 140,60 L230,48 C285,40 300,80 270,105 C245,125 250,150 285,155 L345,160 C385,165 392,215 350,225 L150,235 C100,240 70,215 60,170 Z"/>
+      </defs>
+      <use href="#track" class="sec s1"/>
+      <use href="#track" class="sec s2"/>
+      <use href="#track" class="sec s3"/>
+      <path id="start" d="M46,170 L74,170" stroke="#f3f2ee" stroke-width="4"/>
+      <circle id="car" r="8" cx="60" cy="170"/>
+    </svg>
+    <p class="trackcap" id="trackcap"></p>
+    </div>
+  </header>
+
+  <main class="home">
+    <div class="strip" aria-hidden="true">
+      <svg viewBox="-1000 0 2900 170" preserveAspectRatio="xMidYMid meet" focusable="false">
+        <defs>
+          <pattern id="kerbp" width="40" height="10" patternUnits="userSpaceOnUse"><rect width="20" height="10" fill="#d9251d"/><rect x="20" width="20" height="10" fill="#f3f2ee"/></pattern>
+        </defs>
+        <rect x="-1000" y="122" width="2900" height="34" fill="#222428"/>
+        <rect x="-1000" y="156" width="2900" height="10" fill="url(#kerbp)"/>
+        <path class="marks" d="M385,131 H2045" />
+        <g class="smoke">
+          <circle cx="385" cy="124" r="14" style="--dx:-90px;--dy:-30px;animation-delay:0s"/>
+          <circle cx="390" cy="126" r="12" style="--dx:-60px;--dy:-48px;animation-delay:.25s"/>
+          <circle cx="380" cy="126" r="16" style="--dx:-130px;--dy:-14px;animation-delay:.5s"/>
+          <circle cx="388" cy="122" r="12" style="--dx:-40px;--dy:-60px;animation-delay:.75s"/>
+          <circle cx="384" cy="127" r="15" style="--dx:-110px;--dy:-38px;animation-delay:1s"/>
+          <circle cx="392" cy="125" r="11" style="--dx:-20px;--dy:-52px;animation-delay:1.25s"/>
+        </g>
+        <g class="car">
+          <path d="M18,62 H34 V68 H46 L64,72 L92,58 L120,60 L150,82 L206,92 L218,100 L206,106 L22,106 L16,86 Z" fill="#d9251d"/>
+          <rect x="8" y="54" width="4" height="34" fill="#f3f2ee"/><rect x="8" y="58" width="30" height="5" fill="#f3f2ee"/>
+          <path d="M194,106 L236,108 V113 L186,113 Z" fill="#f3f2ee"/>
+          <path d="M92,58 L100,46 H118 L122,60 Z" fill="#0b0b0c"/><circle cx="108" cy="54" r="7" fill="#f3f2ee"/>
+          <g class="wheel" transform="translate(45 108)"><circle r="22" fill="#111214" stroke="#3a3c41" stroke-width="2"/><g class="spin"><circle r="10" fill="#f3f2ee"/><path d="M-10,0 H10 M0,-10 V10" stroke="#111214" stroke-width="3"/></g></g>
+          <g class="wheel" transform="translate(180 108)"><circle r="20" fill="#111214" stroke="#3a3c41" stroke-width="2"/><g class="spin"><circle r="9" fill="#f3f2ee"/><path d="M-9,0 H9 M0,-9 V9" stroke="#111214" stroke-width="3"/></g></g>
+        </g>
+      </svg>
+    </div>
+
+    <ul class="cards">
+      <li><a href="utrke.html"><b>Utrke</b><span>Svih 314 utrka od 2012. s ocjenama u tri sektora. Filtriraj po vozaču, timu, stazi i sezoni.</span></a></li>
+      <li><a href="statistika.html"><b>Statistika</b><span>Prosjek publike po sezonama i staze poredane po ocjeni ili broju pretjecanja.</span></a></li>
+      <li><a href="o-meni.html"><b>O meni</b><span>Tko sam, što studiram i zašto je Vettel moj najdraži vozač.</span></a></li>
+      <li><a href="ocjenjivanje.html"><b>O ocjenjivanju</b><span>Kako ocjenjujem utrke, odakle su podaci i kako su brojke izračunate.</span></a></li>
+    </ul>
+    <button type="button" class="more pauzabtn" id="pauza" aria-pressed="false">Pauziraj animaciju</button>
+  </main>
+
+  <footer>
+    <span class="tag"><i aria-hidden="true"></i>MLI</span>
+    <nav id="links" aria-label="Poveznice"></nav>
+  </footer>
+
+  <noscript><p class="ns">Za prikaz ocjena uključi JavaScript.</p></noscript>
+  <script src="js/app.js?v=18"></script>
+</body>
+</html>

@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="hr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Statistika | Luka Mlinac</title>
+  <meta name="description" content="Prosjek ocjena po sezonama i najbolje staze Formule 1 od 2012.">
+  <link rel="stylesheet" href="css/fonts.css?v=9">
+  <link rel="stylesheet" href="css/style.css?v=18">
+</head>
+<body data-page="statistika">
+  <div class="kerb" aria-hidden="true"></div>
+  <nav class="topnav" aria-label="Glavna navigacija"><span class="tag"><i aria-hidden="true"></i>MLI</span><a href="index.html">Početna</a><a href="utrke.html">Utrke</a><a href="statistika.html" aria-current="page">Statistika</a><a href="o-meni.html">O meni</a><a href="ocjenjivanje.html">O ocjenjivanju</a><a href="prijava.html" id="navauth" class="navauth">Prijava</a></nav>
+
+  <header class="page-head">
+    <h1>Statistika</h1>
+    <p>Prosjeci publike po sezonama i staze poredane po ocjeni ili broju pretjecanja. Klik otvara odgovarajuće utrke.</p>
+  </header>
+
+  <main>
+    <section class="seasons" aria-labelledby="st">
+      <h2 id="st">Sezone u prosjeku</h2>
+      <p class="lead">Stupac je prosjek ocjena publike, a bijela točka je Lukin prosjek. Klik na stupac otvara tu sezonu u tablici.</p>
+      <div class="chart" id="chart" role="group" aria-label="Prosječna ocjena publike po sezonama"></div>
+      <p class="chartnote" id="chartnote"></p>
+    </section>
+
+    <section class="seasons" aria-labelledby="tt">
+      <h2 id="tt">Najbolje staze</h2>
+      <div class="seg" role="group" aria-label="Poredak staza">
+        <button type="button" id="tb-ocj" aria-pressed="true">Po ocjeni</button>
+        <button type="button" id="tb-pret" aria-pressed="false">Po pretjecanjima</button>
+      </div>
+      <p class="lead" id="tracklead"></p>
+      <ol class="tracks" id="tracks"></ol>
+      <button type="button" class="more" id="tracks-all" aria-expanded="false">Prikaži sve staze</button>
+    </section>
+
+  </main>
+
+  <footer>
+    <span class="tag"><i aria-hidden="true"></i>MLI</span>
+    <nav id="links" aria-label="Poveznice"></nav>
+  </footer>
+
+  <noscript><p class="ns">Za prikaz ocjena uključi JavaScript.</p></noscript>
+  <script src="js/app.js?v=18"></script>
+</body>
+</html>

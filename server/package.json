@@ -1,0 +1,23 @@
+{
+  "name": "mlinac-f1-ocjene",
+  "version": "2.0.0",
+  "description": "Osobna stranica s ocjenama utrka Formule 1 (Express + Postgres), seminarski rad iz kolegija Mrežni i mobilni operacijski sustavi",
+  "author": "Luka Mlinac",
+  "license": "UNLICENSED",
+  "private": true,
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "compression": "^1.7.4",
+    "express": "^4.19.2",
+    "express-rate-limit": "^7.4.0",
+    "jsonwebtoken": "^9.0.2",
+    "pg": "^8.12.0"
+  }
+}
