@@ -2,7 +2,7 @@
 
 Web aplikacija s ocjenama svih 314 utrka Formule 1 od 2012. do 2026. Svaka utrka ocjenjuje se od 1 do 10 u tri sektora (Borbe, Strategija, Završnica). Aplikacija prikazuje i ocjene publike, rezultate vozača i timova, obrise staza te procjenu broja pretjecanja. Registrirani korisnici spremaju vlastite ocjene u bazu podataka.
 
-Seminarski rad iz kolegija *Mrežni i mobilni operacijski sustavi* (FIIT Rijeka, Multimedijski sustavi). Autor: **Luka Mlinac**.
+Seminarski rad iz kolegija *Mrežni i mobilni operacijski sustavi* (Fakultet informatike i digitalnih tehnologija, Rijeka, studij Informatika i digitalne tehnologije, modul Multimedijski sustavi). Autor: **Luka Mlinac**.
 
 | | |
 |---|---|

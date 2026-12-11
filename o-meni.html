@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="hr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>O meni | Luka Mlinac</title>
+  <meta name="description" content="Luka Mlinac: student informatike i digitalnih tehnologija iz Rijeke, ljubitelj Formule 1 i Sebastiana Vettela.">
+  <link rel="stylesheet" href="css/fonts.css?v=9">
+  <link rel="stylesheet" href="css/style.css?v=19">
+</head>
+<body data-page="o-meni">
+  <div class="kerb" aria-hidden="true"></div>
+  <nav class="topnav" aria-label="Glavna navigacija"><span class="tag"><i aria-hidden="true"></i>MLI</span><a href="index.html">Početna</a><a href="utrke.html">Utrke</a><a href="statistika.html">Statistika</a><a href="o-meni.html" aria-current="page">O meni</a><a href="ocjenjivanje.html">O ocjenjivanju</a><a href="prijava.html" id="navauth" class="navauth">Prijava</a></nav>
+
+  <header class="page-head">
+    <h1>O meni</h1>
+    <p>Student sam informatike i digitalnih tehnologija iz Rijeke. Formulu 1 pratim od 2012., a ova stranica je moj način da je zapamtim.</p>
+  </header>
+
+  <main>
+    <section class="kartica" aria-labelledby="k1">
+      <h2 id="k1">Luka Mlinac</h2>
+      <dl class="facts">
+        <dt>Grad</dt><dd>Rijeka</dd>
+        <dt>Studij</dt><dd>3. godina, Informatika i digitalne tehnologije (modul Multimedijski sustavi), Fakultet informatike i digitalnih tehnologija, Rijeka</dd>
+        <dt>Interesi</dt><dd>Motosport, IT, fitness industrija, kulinarstvo</dd>
+        <dt>Programiranje</dt><dd>Python, C#, C++, HTML i CSS, osnove s fakulteta</dd>
+        <dt>Simracing</dt><dd>Vozio sam utrke na računalu i od toga nekada zarađivao</dd>
+        <dt>Sport</dt><dd>Futsal i teretana</dd>
+        <dt>Formula 1</dt><dd>Pratim od 2012. Najdraži vozač je Sebastian Vettel</dd>
+      </dl>
+    </section>
+
+    <section class="simracing" aria-labelledby="sr">
+      <h2 id="sr">Simracing</h2>
+      <p class="lead">Prije nego što sam počeo ocjenjivati prave utrke, vozio sam virtualne. Simracing je vožnja na računalu s volanom i pravilima kao u pravoj utrci, s vremenima krugova i ljestvicama. Nekada sam od toga i zarađivao. Ovo su dvije moje snimke.</p>
+      <div class="videa">
+        <figure>
+          <video controls preload="none" poster="media/video/silverstone.jpg" src="media/video/silverstone.mp4">Preglednik ne podržava video.</video>
+          <figcaption>Silverstone, krug za pole poziciju u Alpha Tauriju (F1 22)</figcaption>
+        </figure>
+        <figure>
+          <video controls preload="none" poster="media/video/krug-2022.jpg" src="media/video/krug-2022.mp4">Preglednik ne podržava video.</video>
+          <figcaption>Vremenski krug u F1 22, snimka iz srpnja 2022.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="galerija" id="galerija" aria-labelledby="gt">
+      <h2 id="gt">Moj najdraži vozač: Sebastian Vettel</h2>
+      <p class="lead">Četiri naslova prvaka s Red Bullom (2010.–2013.), a nakon toga Ferrari i Aston Martin. Odaberi momčad, a klik na fotografiju je povećava.</p>
+      <div class="seg" role="group" aria-label="Filtriraj fotografije po momčadi" id="gteam"></div>
+      <div class="gal" id="gal"></div>
+      <p class="chartnote">Fotografije su preuzete s weba i koriste se samo u obrazovne svrhe (seminarski rad). Autorska prava pripadaju izvornim autorima.</p>
+      <a class="more" href="utrke.html?vozac=Sebastian%20Vettel" id="gfilter">Prikaži Vettelove utrke u tablici</a>
+    </section>
+    <dialog id="lb" aria-label="Povećana fotografija"><button type="button" id="lbx" aria-label="Zatvori">Zatvori</button><img id="lbi" alt=""></dialog>
+
+  </main>
+
+  <footer>
+    <span class="tag"><i aria-hidden="true"></i>MLI</span>
+    <nav id="links" aria-label="Poveznice"></nav>
+  </footer>
+
+  <noscript><p class="ns">Za prikaz ocjena uključi JavaScript.</p></noscript>
+  <script src="js/galerija.js?v=19" defer></script>
+  <script src="js/app.js?v=19"></script>
+</body>
+</html>

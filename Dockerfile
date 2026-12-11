@@ -1,7 +1,8 @@
 # =============================================================================
 # Dockerfile: osobna stranica "Ocjene utrka Formule 1 od 2012."
 #
-# Autor:     Luka Mlinac (FIIT Rijeka, Multimedijski sustavi)
+# Autor:     Luka Mlinac (Fakultet informatike i digitalnih tehnologija, Rijeka,
+#            studij Informatika i digitalne tehnologije)
 # Kolegij:   Mrežni i mobilni operacijski sustavi, seminarski rad
 # Opis slike: web aplikacija s pet podstranica (HTML, CSS, JavaScript, JSON
 #            podaci) koja prikazuje ocjene svih utrka Formule 1 od 2012. do

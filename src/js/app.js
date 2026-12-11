@@ -596,10 +596,9 @@ function init() {
   render();
 }
 
-// Auto vozi krug po stazi, osim ako je u sustavu uključeno smanjeno kretanje
+// Auto vozi krug po stazi (animacija je mala i ne ovisi o postavci sustava za smanjeno kretanje)
 function lap() {
   if (!has('track')) return;
-  if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
   const path = $('track'), car = $('car');
   const start = performance.now();
   (function frame(t) {
